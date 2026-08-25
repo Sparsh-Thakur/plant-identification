@@ -1,4 +1,4 @@
-# plant-identification
+# Plant-identification
 FloraScan — Plant Identification App
 
 FloraScan is a web application that identifies plants from uploaded images using the PlantNet API.
