@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FloraScan - Identify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-content">
+      <h1>🌱 FloraScan</h1>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="identify.html" class="active">Identify</a>
+        <a href="about.html">About</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Upload Section -->
+    <section class="card upload-card">
+      <h2>Identify New Plant</h2>
+      <form id="plantForm">
+        <div class="drop-zone" id="dropZone">
+          <input type="file" id="imageInput" accept="image/*" required hidden>
+          <div id="dropZoneText">
+            <span class="upload-icon">📷</span>
+            <p>Click or Drag & Drop an image here</p>
+          </div>
+          <img id="imagePreview" alt="Preview" class="hidden">
+        </div>
+
+        <div class="input-group">
+          <label for="notesInput">Notes (Optional):</label>
+          <input type="text" id="notesInput" placeholder="e.g. Found in backyard garden">
+        </div>
+
+        <button type="submit" id="submitBtn">Identify & Save</button>
+      </form>
+      <div id="statusMessage" class="status-msg"></div>
+    </section>
+
+    <!-- History Section -->
+    <section class="card history-card">
+      <h2>Recent Identifications</h2>
+      <div id="plantGrid" class="plant-grid">
+        <!-- Dynamic Plant Cards load here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 FloraScan. Made for plant lovers.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
