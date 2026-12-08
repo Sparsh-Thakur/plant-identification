@@ -101,7 +101,7 @@ app.delete('/api/plants/:id', (req, res) => {
     return res.json({ message: 'Plant record deleted successfully.' });
   }
 
-  res.status().json({ error: 'Plant record not found.' });
+  res.status(404).json({ error: 'Plant record not found.' });
 });
 
 // Start Server
