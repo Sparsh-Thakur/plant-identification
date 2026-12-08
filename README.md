@@ -80,9 +80,3 @@ Display Name & Confidence Score
 - Search history
 - Dark mode
 - Mobile UI improvements
-
-## 👨‍💻 Author
-
-Sparsh Thakur
-
-GitHub: https://github.com/Sparsh-Thakur
