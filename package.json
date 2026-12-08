@@ -1,7 +1,7 @@
 {
   "name": "plant-identifier-express",
   "version": "1.0.0",
-  "description": "Plant identification app built with Express and Vanilla JS",
+  "description": "Plant identification web application built with Express.js and the PlantNet API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
